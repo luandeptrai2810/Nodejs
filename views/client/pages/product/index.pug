@@ -1,3 +1,35 @@
 extends ../../layouts/default.pug
+include ../../mixin/box-head.pug
 block main
-    h1 Trang danh sách sản phẩm
+
+    .container.my-3
+        .row
+            .box-head
+                +box-head("Danh sách sản phẩm")
+        
+        .row
+            .col-4.mb-3
+                div.product-item
+                    .inner-image
+                        img(src="/img/bdsq9.jpg" alt="Iphone 9")
+                    .inner-content
+                        h3.inner-title  Bất động sản quận 9
+                        .inner-price-new 800000$
+                        .inner-price-old 1000000$
+                        .inner-discount -20% 
+                .product-item
+                    .inner-image
+                        img(src="/img/bdsq9.jpg" alt="Iphone 9")
+                    .inner-content
+                        h3.inner-title  Bất động sản quận 9
+                        .inner-price-new 800000$
+                        .inner-price-old 1000000$
+                        .inner-discount -20% 
+                .product-item
+                    .inner-image
+                        img(src="/img/bdsq9.jpg" alt="Iphone 9")
+                    .inner-content
+                        h3.inner-title  Bất động sản quận 9
+                        .inner-price-new 800000$
+                        .inner-price-old 1000000$
+                        .inner-discount -20% 
